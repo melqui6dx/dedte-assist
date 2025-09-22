@@ -1,0 +1,15 @@
+{
+  "name": "@dedte-assist/shared",
+  "version": "1.0.0",
+  "description": "Tipos compartidos entre frontend y backend",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "type-check": "tsc --noEmit",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

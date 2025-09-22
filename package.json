@@ -1,0 +1,24 @@
+{
+  "name": "dedte-assist",
+  "version": "1.0.0",
+  "description": "Sistema de soporte estudiantil para DEDTE",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "pnpm --parallel run dev",
+    "build": "pnpm --recursive run build",
+    "start": "pnpm --parallel run start",
+    "lint": "pnpm --recursive run lint",
+    "type-check": "pnpm --recursive run type-check",
+    "test": "pnpm --recursive run test"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "packageManager": "pnpm@8.0.0"
+}

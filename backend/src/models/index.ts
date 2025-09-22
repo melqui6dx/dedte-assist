@@ -1,0 +1,6 @@
+export { User, type UserDocument } from './User'
+export { Student, type StudentDocument } from './Student'
+export { Category, type CategoryDocument } from './Category'
+export { Ticket, type TicketDocument } from './Ticket'
+export { FAQ, type FAQDocument } from './FAQ'
+export { FormResponse, type FormResponseDocument } from './FormResponse'
